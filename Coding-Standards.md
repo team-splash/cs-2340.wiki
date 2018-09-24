@@ -1,3 +1,4 @@
 # Naming Conventions
 * **Package** names should be comprise only lower-case characters.  If there are two or more words in a package name, then the words should run together, without any inter-word separators or camel case.  For example, "donation" and "tracker" would run together into the package name `donationtracker`.  Because longnameswithoutinterwordseparatorsorcamelcase are difficult to read, package names should be as short as possible.
 * **Class** names should be in upper camel case.  They should also be descriptive and not overly-verbose, unlike some of [these](http://java.metagno.me/).
+* **Interface** names should follow the same conventions as do class names.  They should **NOT** start with an "I" to indicate an interface.  For example, a potential interface name `IDonationTracker` should instead be simply `DonationTracker`.
